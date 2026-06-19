@@ -1,6 +1,7 @@
 # FraudForge
 
 A full-stack tool for generating realistic, privacy-safe synthetic banking transaction data with genuine behavioral fraud patterns built in.
+[Watch the Demo Video Here](https://github.com/user-attachments/assets/3b765b33-e5e1-4ae9-a5b7-b4802b4039ce)
 
 ## The Problem
 
